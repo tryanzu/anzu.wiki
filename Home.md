@@ -34,7 +34,7 @@ git submodule update --init --recursive
 
 Install the frontend dependencies with `npm install`.
 
-Install the frontend dependencies with `dep ensure`.
+Install the core dependencies with `dep ensure`.
 
 ## Configure
 
